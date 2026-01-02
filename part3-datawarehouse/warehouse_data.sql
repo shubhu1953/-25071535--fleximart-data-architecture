@@ -1,0 +1,1 @@
+-- Sample INSERT data for dim_date, dim_product, dim_customer, fact_sales.
